@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Phishing URL Detector</title>
+        <style>
+            body {
+                font-family: Arial, a=sans-serif;
+                background: linear-gradient(to right, #1e3c72, #2a5298);
+                color: white;
+                text-align: center;
+                padding-top: 100px;
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+
+            input {
+                width: 400px;
+                padding: 12px;
+                border-radius: 10px;
+                border: none;
+                font-size: 16px;
+            }
+
+            button {
+                padding: 12px 25px;
+                border-radius: 10px;
+                border: none;
+                background-color: #00c6ff;
+                color: white;
+                font-size: 16px;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background-color: #0072ff;
+            }
+
+            .result {
+                margin-top: 30px;
+                font-size: 24px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>🛡️ Phishing URL Detector </h1>
+        <form method="POST">
+            <input type="text" name="url" placeholder="Enter URL here..." required>
+            <br><br>
+            <button type="submit">Check URL</button>
+        </form>
+        <div class="result" style=""color: {{ color }}>
+            {{ result }}
+        </div>
+    </body>
+</html>
